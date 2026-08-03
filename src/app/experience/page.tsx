@@ -6,8 +6,8 @@ export default function Experience() {
           <div className="mb-8">
             <p>december 2025 - present:</p>
             <ul className="list-inside mt-2 opacity-70">
-              <li>senior software engineer @ <span className="text-[#00bfff]">AT&T</span></li>
-              <li>full stack dev - Daas (Diagnostics as a Service)</li>
+              <li>software engineer II @ <span className="text-[#00bfff]">AT&T</span></li>
+              <li>backend & ai</li>
               <li>java, spring boot, typescript, angular, react, node.js</li>
             </ul>
           </div>
@@ -16,7 +16,7 @@ export default function Experience() {
             <p>july 2024 - december 2025:</p>
             <ul className="list-inside mt-2 opacity-70">
               <li>software engineer @ <span className="text-[#00bfff]">AT&T</span></li>
-              <li>full stack dev - AT&T business center</li>
+              <li>full stack dev</li>
               <li>java, spring boot, typescript, angular</li>
             </ul>
           </div>
@@ -25,17 +25,8 @@ export default function Experience() {
             <p>summer 2023:</p>
             <ul className="list-inside mt-2 opacity-70">
               <li>software engineer intern @ <span className="text-[#00bfff]">AT&T</span></li>
-              <li>development of microservices - AT&T fiber</li>
+              <li>microservices</li>
               <li>java, spring boot, azure</li>
-            </ul>
-          </div>
-
-          <div className="mb-8">
-            <p>summer 2022:</p>
-            <ul className="list-inside mt-2 opacity-70">
-              <li>software engineer intern @ <span className="text-[#00bfff]">AT&T</span></li>
-              <li>full stack dev on internal financial application</li>
-              <li>python, flask, javascript</li>
             </ul>
           </div>
 
@@ -43,8 +34,8 @@ export default function Experience() {
             <p>tech:</p>
             <ul className="list-inside mt-2 opacity-70">
               <li>python, java, c++, javascript, typescript, sql</li>
-              <li>spring boot, fast api, node.js, next.js, react, angular, flask</li>
-              <li>docker, aws, ci/cd, azure, git, mysql, postgresql, oracle, mongodb</li>
+              <li>spring boot, fast api, node.js, next.js, langgraph, mcp, react, angular, flask</li>
+              <li>docker, kubernetes, aws, ci/cd, azure, git, mysql, postgresql, oracle, mongodb, redis</li>
             </ul>
           </div>
         </div>
