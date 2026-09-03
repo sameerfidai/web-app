@@ -8,7 +8,7 @@ export default function Experience() {
             <ul className="list-inside mt-2 opacity-70">
               <li>software engineer II @ <span className="text-[#00bfff]">AT&T</span></li>
               <li>backend & ai</li>
-              <li>java, spring boot, typescript, angular, react, node.js</li>
+              <li>python, langgraph, java, spring boot</li>
             </ul>
           </div>
 
