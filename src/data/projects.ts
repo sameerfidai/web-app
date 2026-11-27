@@ -14,7 +14,7 @@ export const projects: Project[] = [
         description: [
             "personal finance app with real-time bank syncing and net worth tracking",
             "plaid integration, transaction ingestion, multi-account support, daily snapshots",
-            "streaming ai financial analyst grounded in live financial data with conversation history"
+            "streaming ai financial analyst (claude + sse) grounded in live plaid data, with conversation history and prompt caching"
         ],
         tech: ["next.js", "fastapi", "postgresql", "plaid", "anthropic api"],
         link: {
@@ -39,9 +39,9 @@ export const projects: Project[] = [
         name: "base explorer",
         description: [
             "blockchain explorer for coinbase's base L2 network",
-            "wallet balance lookups, transaction history, real-time eth price data",
+            "wallet balances, transaction history, block data via direct rpc, real-time eth price data",
         ],
-        tech: ["react", "typescript", "python", "web3.py"],
+        tech: ["react", "typescript", "fastapi", "python", "web3.py", "tailwindcss"],
         link: {
             url: "https://base-explorer.vercel.app/",
             label: "website →",
@@ -50,10 +50,11 @@ export const projects: Project[] = [
     {
         name: "fivelegflex",
         description: [
-            "sports betting props analysis app",
+            "serverless sports analytics app aggregating odds from multiple sportsbooks",
             "real-time data for nba, nfl, mlb, wnba, cfb, mls, and more",
+            "aws lambda + api gateway, automated deploys via github actions",
         ],
-        tech: ["next.js", "javascript", "python"],
+        tech: ["next.js", "python", "aws", "github actions"],
         link: {
             url: "https://fivelegflex.com",
             label: "website →",
