@@ -1,20 +1,26 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { STIX_Two_Text } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const stix = STIX_Two_Text({
+  variable: "--font-stix",
   subsets: ["latin"],
+  style: ["normal", "italic"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+const description =
+  "Senior software engineer at AT&T building AI agents, retrieval systems, and production evals. M.S. computer science (machine learning) at Georgia Tech.";
 
 export const metadata: Metadata = {
-  title: "Hello world",
-  description: "By Sameer Fidai",
+  metadataBase: new URL("https://www.sameerfidai.com"),
+  title: "Sameer Fidai · Senior Software Engineer, AI",
+  description,
+  openGraph: {
+    title: "Sameer Fidai · Senior Software Engineer, AI",
+    description,
+    url: "https://www.sameerfidai.com",
+    type: "website",
+  },
 };
 
 export default function RootLayout({
@@ -24,13 +30,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        <main className="mx-auto flex min-h-screen w-full max-w-3xl flex-col items-center justify-center px-6 py-16 text-lg sm:px-8 sm:py-24 font-[family-name:var(--font-geist-mono)]">
-          {children}
-        </main>
-      </body>
+      <body className={`${stix.variable} antialiased`}>{children}</body>
     </html>
   );
 }
