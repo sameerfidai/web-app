@@ -1,6 +1,3 @@
-import Image from "next/image";
-import { projects } from "@/data/projects";
-
 const EMAIL = "sameer.fidai09@gmail.com";
 const GITHUB = "https://github.com/sameerfidai";
 const LINKEDIN = "https://www.linkedin.com/in/sameerfidai/";
@@ -68,8 +65,6 @@ function ResultsTable({
 }
 
 export default function Home() {
-  let figure = 0;
-
   return (
     <main className="paper">
       <header>
@@ -189,71 +184,14 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section" id="projects">
-        <h2>
-          <span className="secno">2</span>Selected Project
-        </h2>
-        <p className="lede">
-          My most recent side project, built and deployed end to end.
-        </p>
-        {projects.map((project) => (
-          <div className="row" key={project.name}>
-            <div className="prose">
-              <h3>
-                {project.name}
-              </h3>
-              <p className="meta">{project.tech.join(", ")}</p>
-              {project.description.map((paragraph) => (
-                <p key={paragraph}>{paragraph}</p>
-              ))}
-              {project.link && (
-                <p>
-                  Live at{" "}
-                  <a
-                    href={project.link.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    {project.link.label}
-                  </a>
-                  .
-                </p>
-              )}
-            </div>
-            {project.image && project.link && (
-              <figure className="figure">
-                <a
-                  className="shot"
-                  href={project.link.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <Image
-                    src={project.image.src}
-                    alt={`Screenshot of ${project.name}`}
-                    width={1040}
-                    height={650}
-                    sizes="(min-width: 1024px) 520px, 100vw"
-                  />
-                </a>
-                <figcaption>
-                  <b>Figure {++figure}:</b> {project.image.caption}
-                </figcaption>
-              </figure>
-            )}
-          </div>
-        ))}
-      </section>
-
       <section className="section" id="skills">
         <h2>
-          <span className="secno">3</span>Technical Skills
+          <span className="secno">2</span>Technical Skills
         </h2>
         <div className="row row-full">
           <div>
             <p className="tcap">
-              <b>Table 3:</b> Languages, frameworks, and platforms used in the
-              work above.
+              <b>Table 3:</b> Languages, frameworks, and platforms.
             </p>
             <table className="booktabs skills">
               <tbody>
@@ -273,12 +211,12 @@ export default function Home() {
 
       <section className="section" id="education">
         <h2>
-          <span className="secno">4</span>Education
+          <span className="secno">3</span>Education
         </h2>
         <div className="row">
           <div>
             <h3>
-              <span className="secno">4.1</span>Georgia Institute of Technology
+              <span className="secno">3.1</span>Georgia Institute of Technology
             </h3>
             <p className="meta">August 2025 to May 2027 (expected) · Atlanta, GA</p>
             <p>
@@ -287,7 +225,7 @@ export default function Home() {
           </div>
           <div>
             <h3>
-              <span className="secno">4.2</span>The University of Georgia
+              <span className="secno">3.2</span>The University of Georgia
             </h3>
             <p className="meta">August 2020 to May 2024 · Athens, GA</p>
             <p>B.S. in Computer Science. Major GPA 3.9 / 4.0.</p>
@@ -297,7 +235,7 @@ export default function Home() {
 
       <section className="section" id="contact">
         <h2>
-          <span className="secno">5</span>Contact
+          <span className="secno">4</span>Contact
         </h2>
         <div className="row row-full">
           <div className="prose lede">

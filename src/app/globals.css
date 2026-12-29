@@ -202,22 +202,10 @@ a:hover {
     padding-bottom: 0;
   }
 
-  .figure figcaption,
   .caption {
     font-size: 0.9375rem;
     line-height: 1.4;
     margin-top: 0.625rem;
-  }
-
-  .shot {
-    display: block;
-    border: 1px solid var(--rule);
-  }
-
-  .shot img {
-    display: block;
-    width: 100%;
-    height: auto;
   }
 
   .booktabs {
